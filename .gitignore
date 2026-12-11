@@ -1,0 +1,9 @@
+# Ignore extensionless compiled binaries
+*
+!*.*
+!*/
+
+# Common compiled outputs
+*.out
+*.o
+*.exe
